@@ -1,12 +1,15 @@
 # Contributing
 
-Contributions that improve OEM compatibility, accessibility, reliability, privacy, or user experience are welcome.
+Contributions that improve OEM compatibility, accessibility, reliability, privacy, localization (English/Bengali), or UI polish are welcome.
 
 1. Fork the repository and create a focused branch.
-2. Build with JDK 17 and Android SDK Platform 36.
-3. Run `./gradlew :app:assembleDebug :app:lintDebug`.
-4. Test accessibility changes on a disposable package, never an essential component.
-5. Keep signing files, device dumps, APKs, and local SDK paths out of commits.
-6. Open a pull request explaining behavior changes and device coverage.
+2. Build with **JDK 17**, **Android SDK Platform 36**, and **Build Tools 36.0.0**.
+3. Run all checks before opening a PR:
+   ```bash
+   ./gradlew :app:testDebugUnitTest :app:testReleaseUnitTest :app:lintDebug :app:lintRelease :app:assembleDebug
+   ```
+4. Test accessibility changes on disposable test apps (see `tools/testapps/build_testapps.sh`), never on essential system components.
+5. Keep signing keys, `local.properties`, device dumps, APKs, and videos out of commits.
+6. Ensure every new string exists in both `values/strings.xml` and `values-bn/strings.xml` (`MissingTranslation` fails the build).
 
-Do not add analytics, advertising, trackers, unnecessary network access, root requirements, or code/assets copied from another application.
+Do not add `INTERNET` permission, analytics, ads, trackers, root requirements, AndroidX/Compose bloat, or copied third-party code/assets.

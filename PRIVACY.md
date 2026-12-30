@@ -1,28 +1,23 @@
 # Privacy policy
 
-**Effective date:** October 1, 2026
+**Effective date:** December 31, 2026
 
-CloseWise is designed to operate entirely on the device.
+CloseWise / KillApps Ultra 2.0.0 operates entirely on your device.
 
 ## Data accessed
 
-CloseWise can access the installed application inventory, recent foreground-activity events, and the visible content of Android App info screens while a cleanup is running. This access is used only for filtering, exclusions, recent-activity discovery, and Force-stop automation.
+- **Installed app inventory (`QUERY_ALL_PACKAGES`)**: used to display app icons/names, group apps into filters, and check Android's `FLAG_STOPPED` flag.
+- **Accessibility service (`isAccessibilityTool="false"`)**: dynamically restricted to resolved Android System Settings packages and `"android"` confirmation dialogs. It reads only Settings window content **during a user-initiated closing run** to verify the exact target app page, tap **Force stop**, and confirm OK. It is completely idle outside a closing run.
+- **Usage Access (optional)**: if granted, reads recent foreground activity timestamps locally to sort the **Recent** filter.
+- **Notifications (optional)**: if granted on Android 13+, posts closing progress, optional quick-close notification, and suggestion-only reminders.
 
 ## Data collection and transmission
 
-CloseWise does not collect, upload, sell, rent, share, or monetize personal data. It contains no internet permission, analytics, advertising SDK, account system, telemetry, remote configuration, or cloud backend.
+The app does **not** collect, upload, sell, rent, share, or transmit any personal or diagnostic data. It has **no `INTERNET` permission**, no ads, no analytics, no billing, no telemetry, no account system, and no remote backend.
 
-## Local storage
+## Local storage & backups
 
-The app stores only operational preferences on the device, including excluded package names and temporary cleanup-session state. This data is removed when app storage is cleared or the app is uninstalled.
-
-## Accessibility
-
-The accessibility service is restricted to Android Settings. It finds and activates Force stop and confirmation controls. CloseWise does not use accessibility to read messages, type text, capture passwords, inspect unrelated apps, or transmit screen content.
-
-## Usage Access
-
-Usage Access identifies applications foregrounded during the previous 15 minutes. This data remains on the device.
+Protected lists, Custom lists, Failed lists, run history, and preferences stay strictly in private on-device `SharedPreferences` (`android:allowBackup="false"`). Manual backup/restore uses Android's Storage Access Framework (`ACTION_CREATE_DOCUMENT` / `ACTION_OPEN_DOCUMENT`) only when you choose a file. Diagnostics are shared only if you manually tap **Share** in Settings.
 
 ## Contact
 

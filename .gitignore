@@ -4,9 +4,11 @@
 local.properties
 keystore.properties
 *.jks
+*.keystore
 test-artifacts/
 *.log
 *.apk
+*.mp4
 androguard.db
 .idea/
 *.iml

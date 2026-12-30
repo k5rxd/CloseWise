@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KillApps Ultra</string>
+    <string name="launcher_label">KillApps Ultra</string>
+    <string name="shortcut_close_all">অ্যাপ বন্ধ করুন</string>
+
+    <!-- Navigation -->
+    <string name="tab_home">হোম</string>
+    <string name="tab_rules">নিয়ম</string>
+    <string name="tab_history">ইতিহাস</string>
+    <string name="tab_settings">সেটিংস</string>
+
+    <!-- Service status pills -->
+    <string name="status_ready">প্রস্তুত</string>
+    <string name="status_restart">পুনরায় চালু করুন</string>
+    <string name="status_off">সার্ভিস বন্ধ</string>
+
+    <!-- Home -->
+    <plurals name="headline_can_close">
+        <item quantity="one">%1$sটি অ্যাপ বন্ধ করা যাবে</item>
+        <item quantity="other">%1$sটি অ্যাপ বন্ধ করা যাবে</item>
+    </plurals>
+    <string name="headline_all_clear">বন্ধ করার মতো অ্যাপ নেই</string>
+    <string name="headline_loading">অ্যাপ পরীক্ষা করা হচ্ছে…</string>
+    <string name="home_subtitle">খোলা রাখতে অ্যাপে ট্যাপ করুন। আরও বিকল্পের জন্য চেপে ধরে রাখুন।</string>
+    <string name="memory_line">%1$s / %2$s ব্যবহৃত • %3$s খালি (%4$s%%)</string>
+    <string name="memory_a11y">মেমোরি %1$s শতাংশ ব্যবহৃত, %3$s-এর মধ্যে %2$s খালি</string>
+    <plurals name="cta_close_apps">
+        <item quantity="one">%1$sটি অ্যাপ বন্ধ করুন</item>
+        <item quantity="other">%1$sটি অ্যাপ বন্ধ করুন</item>
+    </plurals>
+    <string name="cta_nothing_to_close">বন্ধ করার কিছু নেই</string>
+    <string name="stop">থামান</string>
+    <string name="done">সম্পন্ন</string>
+
+    <!-- Search & Filters -->
+    <string name="search_apps">অ্যাপ খুঁজুন</string>
+    <string name="search_hint">অ্যাপের নাম লিখুন…</string>
+    <string name="filter_apps">তালিকা বাছাই</string>
+    <string name="filter_recent">সাম্প্রতিক</string>
+    <string name="filter_all_not_stopped">বন্ধ নয় এমন সব</string>
+    <string name="filter_custom">কাস্টম তালিকা</string>
+    <string name="filter_protected">সুরক্ষিত</string>
+    <string name="filter_system">সিস্টেম</string>
+    <string name="clear_search">খোঁজা মুছুন</string>
+
+    <!-- Tile accessibility & lock toasts -->
+    <string name="tile_a11y_unlocked">%1$s, বন্ধ করা হবে। খোলা রাখতে ট্যাপ করুন।</string>
+    <string name="tile_a11y_locked">%1$s, খোলা রাখার জন্য তালাবদ্ধ। তালা খুলতে ট্যাপ করুন।</string>
+    <string name="tile_a11y_protected">%1$s, সুরক্ষিত: %2$s।</string>
+    <string name="tile_action_options">অ্যাপের বিকল্প খুলুন</string>
+    <string name="toast_locked">%1$s তালাবদ্ধ — খোলা থাকবে</string>
+    <string name="toast_unlocked">%1$s-এর তালা খোলা হয়েছে</string>
+    <string name="toast_essential_protected">%1$s সুরক্ষিত (%2$s)</string>
+
+    <!-- Empty & loading states -->
+    <string name="loading_apps">ইনস্টল করা অ্যাপ খোঁজা হচ্ছে…</string>
+    <string name="empty_home_recent">সম্প্রতি ব্যবহৃত কোনো অ্যাপ বন্ধের জন্য বাকি নেই।</string>
+    <string name="empty_home_all">এই তালিকার সব অ্যাপ ইতিমধ্যেই বন্ধ আছে।</string>
+    <string name="empty_home_custom">আপনার কাস্টম তালিকা খালি। নিয়ম ট্যাব থেকে অ্যাপ যোগ করুন।</string>
+    <string name="empty_home_protected">এখনো কোনো সুরক্ষিত অ্যাপ নেই। খোলা রাখতে হোমে যেকোনো অ্যাপে ট্যাপ করুন।</string>
+    <string name="empty_home_system">বন্ধ করার মতো কোনো সিস্টেম অ্যাপ পাওয়া যায়নি।</string>
+    <string name="empty_search">“%1$s” নামের কোনো অ্যাপ পাওয়া যায়নি।</string>
+
+    <!-- Service Off / Recovery / Onboarding -->
+    <string name="service_off_title">অ্যাক্সেসিবিলিটি সার্ভিস বন্ধ আছে</string>
+    <string name="service_off_msg">আপনার নির্বাচিত অ্যাপগুলোর অ্যাপ তথ্য পাতা খুলে জোরপূর্বক বন্ধ চাপার জন্য অ্যাক্সেসিবিলিটি সার্ভিস চালু করুন।</string>
+    <string name="service_off_btn">সার্ভিস চালু করুন</string>
+    <string name="service_disconnected_title">সার্ভিস চালু আছে, কিন্তু সংযুক্ত নয়</string>
+    <string name="service_disconnected_msg">অ্যান্ড্রয়েড এখনো সার্ভিসটি সংযুক্ত করেনি। অ্যাক্সেসিবিলিটি সেটিংসে গিয়ে এটি বন্ধ করে আবার চালু করুন। অ্যান্ড্রয়েড ১৭-এর উন্নত সুরক্ষা বা সীমাবদ্ধ সেটিংস চালু থাকলে অ্যাপ তথ্য পাতা থেকে অনুমতি দিন।</string>
+    <string name="service_disconnected_btn">অ্যাক্সেসিবিলিটি খুলুন</string>
+
+    <string name="onboard_title">চালু করার আগে জানুন</string>
+    <string name="onboard_subtitle">আপনার অনুমতি ও নির্দেশের পরই কেবল অ্যান্ড্রয়েডের নিজস্ব অ্যাপ তথ্য পাতা দিয়ে অ্যাপ বন্ধ করা হয়।</string>
+    <string name="onboard_does_title">এই সার্ভিস যা করে</string>
+    <string name="onboard_does_body">• আপনার বেছে নেওয়া প্রতিটি অ্যাপের সিস্টেম অ্যাপ তথ্য পাতা খোলে।\n• পাতাটি ঠিক ওই অ্যাপের কিনা তা যাচাই করে।\n• জোরপূর্বক বন্ধ ও নিশ্চিতকরণ বাটন চেপে অ্যাপটি বন্ধ হয়েছে কিনা যাচাই করে।</string>
+    <string name="onboard_never_title">এটি যা কখনোই করে না</string>
+    <string name="onboard_never_body">• আপনার বার্তা, পাসওয়ার্ড বা অন্য কোনো অ্যাপের পর্দা কখনো পড়ে না।\n• কেবল সিস্টেম সেটিংস পাতাতেই সীমাবদ্ধ এবং বন্ধ করার কাজ না চললে নিষ্ক্রিয় থাকে।\n• সম্পূর্ণ অফলাইন — ইন্টারনেট অনুমতি, বিজ্ঞাপন বা কোনো নজরদারি নেই।</string>
+    <string name="onboard_protect_title">খোলা রাখার প্রস্তাবিত অ্যাপ</string>
+    <string name="onboard_protect_sub">কল, বার্তা, অ্যালার্ম, নিরাপত্তা কোড বা ভিপিএন পরিচালনাকারী অ্যাপগুলো সুরক্ষিত রাখুন।</string>
+    <string name="onboard_agree_btn">সম্মত হয়ে সেটিংস খুলুন</string>
+    <string name="onboard_later_btn">এখন নয়</string>
+    <string name="onboard_protect_btn">নির্বাচিতগুলো সুরক্ষিত করুন</string>
+
+    <!-- Closing & Done (A · Orbit) -->
+    <string name="closing_opening">%1$s খোলা হচ্ছে…</string>
+    <string name="closing_app">%1$s বন্ধ হচ্ছে</string>
+    <string name="closing_step_of">%2$sটির মধ্যে %1$sটি</string>
+    <string name="orb_left_to_close">বাকি আছে</string>
+    <string name="orb_kept_count">%1$sটি সুরক্ষিত</string>
+    <string name="done_title_all_quiet">সব কাজ সম্পন্ন</string>
+    <string name="done_title_partial">কাজ সম্পন্ন হয়েছে</string>
+    <string name="done_title_stopped">থামানো হয়েছে</string>
+    <string name="done_duration">%1$s সেকেন্ডে সম্পন্ন</string>
+    <string name="done_stat_closed">বন্ধ</string>
+    <string name="done_stat_kept">সুরক্ষিত</string>
+    <string name="done_stat_failed">ব্যর্থ</string>
+    <string name="done_stat_deferred">স্থগিত</string>
+    <string name="done_verified_note">অ্যান্ড্রয়েড যেসব অ্যাপ সত্যিই বন্ধ হয়েছে বলে নিশ্চিত করেছে, কেবল সেগুলোই বন্ধ হিসেবে গণনা করা হয়েছে।</string>
+    <string name="done_issues_title">বন্ধ করা যায়নি</string>
+    <string name="retry">আবার চেষ্টা</string>
+    <string name="retry_count">আবার চেষ্টা (%1$s)</string>
+
+    <!-- App Sheet -->
+    <string name="sheet_close_now">এখনই বন্ধ করুন</string>
+    <string name="sheet_protect">খোলা রাখুন (সুরক্ষিত)</string>
+    <string name="sheet_unprotect">বন্ধ করার অনুমতি দিন</string>
+    <string name="sheet_add_custom">কাস্টম তালিকায় যোগ করুন</string>
+    <string name="sheet_remove_custom">কাস্টম তালিকা থেকে সরান</string>
+    <string name="sheet_app_info">অ্যাপ তথ্য খুলুন</string>
+    <string name="sheet_create_shortcut">হোম পর্দায় শর্টকাট বানান</string>
+    <string name="sheet_stopped">ইতিমধ্যেই বন্ধ</string>
+    <string name="sheet_not_stopped">বন্ধ নয়</string>
+    <string name="sheet_version">সংস্করণ %1$s</string>
+    <string name="sheet_last_used">শেষ ব্যবহার %1$s</string>
+    <string name="sheet_protected_reason">সুরক্ষিত: %1$s</string>
+    <string name="essential_blocked">এই জরুরি অ্যাপটি সুরক্ষিত এবং বন্ধ করা যাবে না।</string>
+
+    <!-- Rules Tab -->
+    <string name="rules_protected_title">সুরক্ষিত অ্যাপ</string>
+    <string name="rules_protected_sub">একসঙ্গে বন্ধ করার সময় এগুলো খোলা থাকবে</string>
+    <string name="rules_custom_title">কাস্টম তালিকা</string>
+    <string name="rules_custom_sub">কাস্টম বাছাই চালু থাকলে এই অ্যাপগুলো বন্ধ হবে</string>
+    <string name="rules_failed_title">বন্ধ হতে ব্যর্থ</string>
+    <string name="rules_failed_sub">সম্প্রতি যেসব অ্যাপ বন্ধ করা যায়নি</string>
+    <string name="rules_suggest_title">পরামর্শ নিয়ম</string>
+    <string name="rules_suggest_sub">নিয়মগুলো কেবল বিজ্ঞপ্তির মাধ্যমে পরামর্শ দেয়। আপনি ট্যাপ করলেই কেবল বন্ধ করা শুরু হয়।</string>
+    <string name="rules_add">+ যোগ করুন</string>
+    <string name="rules_protect_suggestions">সুরক্ষার পরামর্শ</string>
+    <string name="rules_more_actions">আরও বিকল্প</string>
+    <string name="rules_clear_protected">সুরক্ষিত তালিকা মুছুন</string>
+    <string name="rules_clear_custom">কাস্টম তালিকা মুছুন</string>
+    <string name="rules_clear_failed">ব্যর্থ তালিকা মুছুন</string>
+    <string name="rules_clear_confirm_title">তালিকা মুছবেন?</string>
+    <string name="rules_clear_confirm_msg">%1$s থেকে সব অ্যাপ সরাবেন? আপনার ইতিহাস মুছবে না।</string>
+    <string name="empty_protected">এখনো কোনো সুরক্ষিত অ্যাপ নেই। যোগ করতে + যোগ করুন চাপুন অথবা হোমে অ্যাপে ট্যাপ করুন।</string>
+    <string name="empty_custom">কাস্টম তালিকায় এখনো কোনো অ্যাপ নেই। বাছাই করতে + যোগ করুন চাপুন।</string>
+    <string name="empty_failed">কোনো ব্যর্থ অ্যাপ নেই। যেসব অ্যাপ জোরপূর্বক বন্ধ করা যাবে না, সেগুলো কারণসহ এখানে দেখা যাবে।</string>
+    <string name="remove">সরান</string>
+
+    <!-- Suggestion Rules -->
+    <string name="rule_unlock">পর্দা খোলার পর পরামর্শ দিন</string>
+    <string name="rule_boot">ফোন পুনরায় চালুর পর পরামর্শ দিন</string>
+    <string name="rule_timer">প্রতি নির্দিষ্ট সময়ে মনে করান…</string>
+    <string name="rule_ram">মেমোরি সীমা পেরোলে পরামর্শ দিন…</string>
+    <string name="rule_off">বন্ধ</string>
+    <string name="rule_minutes">%1$s মিনিট</string>
+    <string name="rule_percent">%1$s%%</string>
+    <string name="rule_cooldown_note">প্রতি ৩০ মিনিটে সর্বোচ্চ একটি পরামর্শ। পটভূমিতে কোনো অবিরাম খোঁজাখুঁজি নেই।</string>
+
+    <!-- History Tab -->
+    <string name="history_empty">এখনো কোনো অ্যাপ বন্ধ করা হয়নি। যাচাই করা ফলাফল দিন অনুযায়ী এখানে দেখা যাবে।</string>
+    <string name="day_today">আজ</string>
+    <string name="day_yesterday">গতকাল</string>
+    <string name="history_summary_line">বন্ধ %1$s • ব্যর্থ %2$s • স্থগিত %3$s • %4$s সেকেন্ড</string>
+    <string name="history_clear">ইতিহাস মুছুন</string>
+    <string name="history_clear_confirm">সংরক্ষিত সব বন্ধ করার ইতিহাস মুছে ফেলবেন?</string>
+
+    <!-- Settings Screen -->
+    <string name="set_section_appearance">চেহারা ও ভাষা</string>
+    <string name="set_section_behavior">বন্ধ করা ও বিজ্ঞপ্তি</string>
+    <string name="set_section_permissions">অনুমতি</string>
+    <string name="set_section_data">ব্যাকআপ ও তথ্য</string>
+    <string name="set_theme">থিম</string>
+    <string name="set_theme_system">সিস্টেম অনুযায়ী</string>
+    <string name="set_theme_light">আলো</string>
+    <string name="set_theme_dark">অন্ধকার</string>
+    <string name="set_language">ভাষা</string>
+    <string name="set_lang_system">সিস্টেম অনুযায়ী</string>
+    <string name="set_lang_en">English</string>
+    <string name="set_lang_bn">বাংলা</string>
+    <string name="set_overlay">বন্ধ করার অ্যানিমেশন পর্দা</string>
+    <string name="set_overlay_sub">অ্যাপ বন্ধের সময় অরবিট অ্যানিমেশন দেখান</string>
+    <string name="set_keep_running">দ্রুত বন্ধ করার বিজ্ঞপ্তি</string>
+    <string name="set_keep_running_sub">এক ট্যাপে অ্যাপ বন্ধ ও পরামর্শ নিয়মের জন্য স্থায়ী বিজ্ঞপ্তি চালু রাখুন</string>
+    <string name="set_confirm">বন্ধ করার আগে নিশ্চিত করুন</string>
+    <string name="set_confirm_sub">একাধিক অ্যাপ বন্ধ শুরুর আগে জিজ্ঞাসা করুন</string>
+    <string name="set_backup">ব্যাকআপ সংরক্ষণ</string>
+    <string name="set_restore">ব্যাকআপ পুনরুদ্ধার</string>
+    <string name="set_diagnostics">সমস্যা নির্ণয় তথ্য</string>
+    <string name="set_help">কীভাবে কাজ করে ও সাহায্য</string>
+    <string name="set_shortcut">হোম পর্দায় শর্টকাট বানান</string>
+    <string name="set_version">সংস্করণ %1$s (%2$s)</string>
+    <string name="set_footer_offline">সংস্করণ %1$s • সম্পূর্ণ অফলাইন • বিজ্ঞাপনমুক্ত • নজরদারিমুক্ত</string>
+
+    <!-- Permissions in Settings -->
+    <string name="perm_accessibility">অ্যাক্সেসিবিলিটি সার্ভিস</string>
+    <string name="perm_accessibility_hint">নির্বাচিত অ্যাপের তথ্য পাতা খুলে জোরপূর্বক বন্ধ চাপে</string>
+    <string name="perm_usage">ব্যবহারের তথ্য অনুমতি</string>
+    <string name="perm_usage_hint">ঐচ্ছিক — সাম্প্রতিক তালিকা সাজাতে সাহায্য করে</string>
+    <string name="perm_notifications">বিজ্ঞপ্তি</string>
+    <string name="perm_notifications_hint">ঐচ্ছিক — দ্রুত বন্ধ ও পরামর্শ বিজ্ঞপ্তির জন্য</string>
+    <string name="perm_granted">অনুমোদিত</string>
+    <string name="perm_turn_on">চালু করুন</string>
+    <string name="perm_open">খুলুন</string>
+
+    <!-- Dialogs & Prompts -->
+    <string name="system_warning_title">সিস্টেম অ্যাপ</string>
+    <string name="system_warning_msg">জরুরি অ্যান্ড্রয়েড অ্যাপগুলো সবসময় সুরক্ষিত থাকে। অন্যান্য সিস্টেম অ্যাপ নিজে থেকে আবার চালু হতে পারে বা সেগুলোর জোরপূর্বক বন্ধ বাটন নিষ্ক্রিয় থাকতে পারে।\n\nসিস্টেম অ্যাপ দেখাবেন?</string>
+    <string name="confirm_close_title">অ্যাপ বন্ধ করবেন?</string>
+    <plurals name="confirm_close_msg">
+        <item quantity="one">%1$sটি অ্যাপ জোরপূর্বক বন্ধ করা হবে। অ্যাপটির অসংরক্ষিত কাজ হারিয়ে যেতে পারে।</item>
+        <item quantity="other">%1$sটি অ্যাপ জোরপূর্বক বন্ধ করা হবে। অ্যাপগুলোর অসংরক্ষিত কাজ হারিয়ে যেতে পারে।</item>
+    </plurals>
+    <string name="unprotect_warning_title">সুরক্ষা সরাবেন?</string>
+    <string name="unprotect_warning_msg">%1$s খোলা রাখার পরামর্শ দেওয়া হয় (%2$s)। তবু কি বন্ধ করার অনুমতি দেবেন?</string>
+    <string name="resume_title">আগের কাজ আবার শুরু করবেন?</string>
+    <plurals name="resume_msg">
+        <item quantity="one">অ্যাপ বন্ধ হওয়ার সময় তালিকায় %1$sটি অ্যাপ বাকি ছিল। এখন কি সেটি বন্ধ করবেন?</item>
+        <item quantity="other">অ্যাপ বন্ধ হওয়ার সময় তালিকায় %1$sটি অ্যাপ বাকি ছিল। এখন কি সেগুলো বন্ধ করবেন?</item>
+    </plurals>
+    <string name="resume_btn">আবার শুরু করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="yes">হ্যাঁ</string>
+    <string name="no">না</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="share">শেয়ার করুন</string>
+
+    <!-- Picker -->
+    <string name="picker_title_exceptions">সুরক্ষিত অ্যাপ বেছে নিন</string>
+    <string name="picker_title_custom">কাস্টম তালিকার অ্যাপ বেছে নিন</string>
+    <string name="picker_select_launched">বন্ধ নয় এমন</string>
+    <string name="picker_all">সব</string>
+    <string name="picker_none">কোনোটি নয়</string>
+    <string name="picker_save">সংরক্ষণ (%1$s)</string>
+    <string name="user_apps">ব্যবহারকারীর অ্যাপ</string>
+    <string name="system_apps">সিস্টেম অ্যাপ</string>
+
+    <!-- Status & Failure Reasons -->
+    <string name="status_success">বন্ধ হয়েছে</string>
+    <string name="status_already_stopped">ইতিমধ্যেই বন্ধ</string>
+    <string name="reason_timeout">অ্যাপটি বন্ধ হতে নির্ধারিত সময় পেরিয়ে গেছে</string>
+    <string name="reason_disabled">অ্যান্ড্রয়েড জোরপূর্বক বন্ধ নিষ্ক্রিয় রেখেছে</string>
+    <string name="reason_notfound">জোরপূর্বক বন্ধ বাটন পাওয়া যায়নি</string>
+    <string name="reason_settings">অ্যাপ তথ্য পাতা খোলেনি বা নাম মেলেনি</string>
+    <string name="reason_restarted">অ্যাপটি সঙ্গে সঙ্গে নিজেই আবার চালু হয়েছে</string>
+    <string name="reason_locked">স্থগিত — পর্দা বন্ধ বা তালাবদ্ধ ছিল</string>
+    <string name="reason_focus_lost">স্থগিত — সেটিংস পাতা থেকে সরে যাওয়া হয়েছিল</string>
+    <string name="reason_service_lost">স্থগিত — অ্যাক্সেসিবিলিটি সার্ভিস বিচ্ছিন্ন হয়েছে</string>
+    <string name="reason_cancelled">আপনি থামিয়ে দিয়েছেন</string>
+
+    <!-- Protection Reasons -->
+    <string name="reason_launcher">হোম লঞ্চার</string>
+    <string name="reason_keyboard">সক্রিয় কীবোর্ড</string>
+    <string name="reason_accessibility">চালু অ্যাক্সেসিবিলিটি সার্ভিস</string>
+    <string name="reason_system_core">অ্যান্ড্রয়েড মূল সিস্টেম</string>
+    <string name="reason_our_app">KillApps Ultra নিজেই</string>
+    <string name="reason_user_locked">আপনি তালাবদ্ধ করেছেন</string>
+    <string name="suggest_sms">প্রধান বার্তা অ্যাপ</string>
+    <string name="suggest_dialer">প্রধান ফোন অ্যাপ</string>
+    <string name="suggest_clock">ঘড়ি ও অ্যালার্ম</string>
+    <string name="suggest_authenticator">যাচাইকরণ অ্যাপ</string>
+    <string name="suggest_vpn">ভিপিএন সার্ভিস</string>
+
+    <!-- Relative times -->
+    <string name="just_now">এইমাত্র</string>
+    <string name="minutes_ago">%1$s মিনিট আগে</string>
+    <string name="hours_ago">%1$s ঘণ্টা আগে</string>
+    <string name="days_ago">%1$s দিন আগে</string>
+
+    <!-- Toasts / Shortcuts / Backup -->
+    <string name="backup_saved">ব্যাকআপ সংরক্ষিত হয়েছে</string>
+    <string name="backup_restored">ব্যাকআপ পুনরুদ্ধার হয়েছে</string>
+    <string name="backup_failed">ব্যাকআপ সংরক্ষণ করা যায়নি</string>
+    <string name="restore_failed">ব্যাকআপ ফাইলটি সঠিক বা সমর্থিত নয়</string>
+    <string name="shortcut_created">হোম পর্দায় শর্টকাট যোগ হয়েছে</string>
+    <string name="shortcut_failed">আপনার লঞ্চার পিন শর্টকাট সমর্থন করে না</string>
+    <string name="kill_none">বন্ধ করার কিছু নেই — অ্যাপগুলো ইতিমধ্যেই বন্ধ।</string>
+    <string name="kill_need_a11y">প্রথমে অ্যাক্সেসিবিলিটি সার্ভিস চালু করুন।</string>
+
+    <!-- Diagnostics & Help -->
+    <string name="diag_title">সমস্যা নির্ণয় তথ্য</string>
+    <string name="help_title">KillApps Ultra কীভাবে কাজ করে</string>
+    <string name="help_body">১. সঠিক অ্যাপ অবস্থা\nঅ্যান্ড্রয়েড সাধারণ অ্যাপকে সব চলমান প্রসেস দেখার অনুমতি দেয় না। KillApps Ultra কেবল সেই অ্যাপগুলো দেখায় যেগুলো এখনো জোরপূর্বক বন্ধ করা হয়নি, এবং ব্যবহারের অনুমতি থাকলে সাম্প্রতিক ক্রমে সাজায়।\n\n২. সেটিংস পাতা দিয়ে নিরাপদ বন্ধ\nবন্ধ করুন চাপলে অ্যাক্সেসিবিলিটি সার্ভিস প্রতিটি খোলা অ্যাপের অ্যাপ তথ্য পাতা খোলে, পাতাটি ঠিক ওই অ্যাপের কিনা যাচাই করে, জোরপূর্বক বন্ধ ও নিশ্চিতকরণ চাপে এবং অ্যাপটি বন্ধ হয়েছে কিনা নিশ্চিত করে।\n\n৩. সুরক্ষিত অ্যাপ\nহোমে যেকোনো অ্যাপে ট্যাপ করে খোলা রাখুন বা তালা খুলুন। জরুরি সিস্টেম অ্যাপ, লঞ্চার, কীবোর্ড, ফোন এবং চালু অ্যাক্সেসিবিলিটি সার্ভিস সবসময় সুরক্ষিত থাকে।\n\n৪. পরামর্শ নিয়ম\nনিয়মগুলো কখনো নিজে থেকে অ্যাপ বন্ধ করে না। শর্ত পূরণ হলে কেবল একটি বিজ্ঞপ্তির পরামর্শ দেয়; আপনি ট্যাপ করলেই কেবল বন্ধ করা শুরু হয়।\n\n৫. অ্যান্ড্রয়েড ১৭ উন্নত সুরক্ষা বা সীমাবদ্ধ সেটিংস\nঅ্যান্ড্রয়েড অ্যাক্সেসিবিলিটি সার্ভিস আটকে দিলে বা বিচ্ছিন্ন করলে KillApps Ultra-এর অ্যাপ তথ্য → উপরের মেনু → সীমাবদ্ধ সেটিংস অনুমতি দিন, অথবা উন্নত সুরক্ষা সেটিংস পরীক্ষা করে সার্ভিসটি আবার চালু করুন।</string>
+
+    <!-- Notifications, Tile, Widgets, Service -->
+    <string name="notif_channel_kill">অ্যাপ বন্ধের অগ্রগতি</string>
+    <string name="notif_channel_keep">দ্রুত বন্ধ বিজ্ঞপ্তি</string>
+    <string name="notif_channel_suggest">বন্ধ করার পরামর্শ</string>
+    <string name="notif_title">KillApps Ultra</string>
+    <string name="notif_close_all">অ্যাপ বন্ধ করুন</string>
+    <string name="notif_hide">লুকান</string>
+    <string name="notif_cancel">থামান</string>
+    <string name="notif_keep_text">%1$sটি অ্যাপ বন্ধ করা যাবে • মেমোরি %2$s%%</string>
+    <string name="notif_suggest_title">অ্যাপ বন্ধ করার পরামর্শ</string>
+    <plurals name="notif_suggest_text">
+        <item quantity="one">এখন %1$sটি অ্যাপ বন্ধ করা যাবে। শুরু করতে ট্যাপ করুন।</item>
+        <item quantity="other">এখন %1$sটি অ্যাপ বন্ধ করা যাবে। শুরু করতে ট্যাপ করুন।</item>
+    </plurals>
+    <string name="suggest_close_now">এখনই বন্ধ করুন</string>
+    <string name="suggest_snooze">পরে</string>
+    <string name="closing_n_of_m">বন্ধ হচ্ছে %1$s/%2$s: %3$s</string>
+    <string name="tile_label">অ্যাপ বন্ধ করুন</string>
+    <string name="tile_subtitle">%1$sটি প্রস্তুত</string>
+    <string name="widget_open">KillApps Ultra খুলুন</string>
+    <string name="widget_kill">অ্যাপ বন্ধ করুন</string>
+    <string name="widget_info">%1$sটি প্রস্তুত • %2$s%%</string>
+    <string name="force_stop">জোরপূর্বক বন্ধ</string>
+    <string name="a11y_service_label">KillApps Ultra</string>
+    <string name="a11y_service_desc">আপনার বেছে নেওয়া অ্যাপগুলোর সিস্টেম অ্যাপ তথ্য পাতা খুলে জোরপূর্বক বন্ধ চাপে এবং বন্ধ হয়েছে কিনা যাচাই করে। কেবল সেটিংস পাতাতেই সীমাবদ্ধ এবং অন্য সময় নিষ্ক্রিয় থাকে। কোনো তথ্য সংগ্রহ করে না।</string>
+
+    <!-- Byte units -->
+    <string name="unit_b">বা.</string>
+    <string name="unit_kb">কেবি</string>
+    <string name="unit_mb">এমবি</string>
+    <string name="unit_gb">জিবি</string>
+    <string name="unit_tb">টিবি</string>
+</resources>

@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application>
+        <!-- Debug-only benchmark receiver. Absent from release builds. -->
         <receiver
-            android:name=".DebugSessionReceiver"
-            android:exported="true"
-            android:permission="android.permission.DUMP">
+            android:name=".DebugKillReceiver"
+            android:permission="android.permission.DUMP"
+            android:exported="true">
             <intent-filter>
-                <action android:name="com.closewise.app.DEBUG_CLOSE" />
+                <action android:name="com.kgr.killapps.DEBUG_KILL"/>
             </intent-filter>
         </receiver>
     </application>

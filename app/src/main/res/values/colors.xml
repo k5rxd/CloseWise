@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="navy">#050B16</color>
-    <color name="surface">#0B182A</color>
-    <color name="surface_alt">#142641</color>
-    <color name="mint">#5EF2BE</color>
-    <color name="cyan">#42DFFF</color>
-    <color name="text_primary">#F8FBFF</color>
-    <color name="text_secondary">#9FB5D2</color>
-    <color name="danger">#FF7283</color>
+    <color name="brand">#2143F5</color>
+    <color name="brand_dark">#0B1C7A</color>
+    <color name="accent_dark">#6A52F0</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="bg_light">#FBFBFD</color>
+    <color name="bg_dark">#080920</color>
+    <color name="accent_red">#C81E1E</color>
 </resources>

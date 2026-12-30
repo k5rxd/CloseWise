@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="close_all"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut"
+        android:shortcutShortLabel="@string/shortcut_close_all"
+        android:shortcutLongLabel="@string/shortcut_close_all">
+        <intent
+            android:action="com.kgr.killapps.ACTION_CLOSE_ALL"
+            android:targetPackage="com.kgr.killapps"
+            android:targetClass="com.kgr.killapps.ShortcutActivity"/>
+    </shortcut>
+</shortcuts>
